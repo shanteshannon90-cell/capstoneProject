@@ -1,0 +1,89 @@
+body {
+  background: blue;
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+}
+
+.container { 
+  background:url(https://codehs.com/uploads/5aa218056c36a394d9a2344abb820234);
+  border-style: solid;
+  height:90vh;
+  width:50vh;
+  border-radius:5vh;
+  margin-right: auto;
+  margin-left:auto;
+  background-color:lightgray;
+  border-width:1vh;
+  margin-top:8.5vh;
+  margin-bottom:8.5vh;
+}
+
+.header{
+  height:11vh;
+  background-color:lightgray;
+  border-top-right-radius: 4vh;
+  border-top-left-radius: 4vh;
+  }
+  
+.header>img{
+  padding-top:.5vh;
+  width:10.3vh;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.startScreen>img {
+  height:56vh;
+  width:50vh; 
+}
+
+.button1{
+  background-color:orange;
+  height:8vh;
+  width:26vh;
+  margin-bottom:1vh;
+  border-radius:1vh;
+  /*font-size:15px;*/
+  margin-left: 11.5vh;
+  font-family:fantasy;
+  color:white;
+  padding:.4vh;
+  
+}
+
+#playButton {
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 25.4px;
+}
+
+.footer{
+  height:13vh;
+  background-color:lightgray;
+  border-bottom-right-radius: 4.2vh;
+  border-bottom-left-radius: 4.2vh; 
+}
+.icons {
+  margin-top: .5vh;
+  width:14vh;
+  height:8vh;
+  border-radius:2vh;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  padding-top: 2.5vh;
+ }
+ 
+ a {
+     color: white;
+     background-color:orange;
+     font-size:3.5vh;
+ }

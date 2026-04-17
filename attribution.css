@@ -1,0 +1,18 @@
+body {
+  background: #f833c3;
+}
+p {
+  color: black;
+  text-align:center;
+}
+h1 {
+  font-weight: bold;
+  text-align: center;
+  color:blue;
+  font-size:7vh; 
+}
+h2 {
+  font-size:3.6vh;
+  text-align: center;
+  color: orange;
+}

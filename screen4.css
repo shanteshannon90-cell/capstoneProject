@@ -1,0 +1,87 @@
+body {
+  background: blue;
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+  text-align: center;
+  color:#0f0fb3;
+  font-size:4vh; 
+}
+h2{
+  font-size:3vh;
+  text-align: center;
+  color: aliceblue;
+}
+.container {
+border-style: solid;
+  height:90vh;
+  width:50vh;
+  border-radius:5vh;
+  margin-right: auto;
+  margin-left:auto;
+  background-color:#f833c3;
+  border-width:1vh;
+}
+.header{
+  height:11vh;
+  background-color:lightgray;
+  border-top-right-radius: 4vh;
+  border-top-left-radius: 4vh;
+}
+.screen4{
+  background-color:#f833c3;
+  height:70vh;
+}
+.footer{
+  height:10.7vh;
+  background-color:lightgray;
+  border-bottom-right-radius: 4.7vh;
+  border-bottom-left-radius: 4.7vh; 
+}
+.icons {
+  margin-top:.1vh;
+  width:14vh;
+  height:8vh;
+  border-radius:2vh;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  padding-top: 1vh;
+ }
+.header>img{
+  width:10vh;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+}
+.option{
+  display:flex;
+  grid-column-gap:10px;
+  justify-content: center;
+  align-items: center;
+}
+.images{ 
+  height:17vh;
+  width:40vh;
+  display: flex;
+  flex-direction:column;
+  padding:.5vh;
+}
+.button{
+  background-color:orange;
+  width:20vh;
+  height:6.5vh;
+  border-radius:2px;
+  text-align: center;
+  padding:1vh;
+  font-family: fantasy;
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right:3vh; 
+  cursor: pointer;
+}
